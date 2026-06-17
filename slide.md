@@ -6,9 +6,10 @@ paginate: true
 
 <!-- _class: title -->
 
-<div class="title-event">公立はこだて未来大学 プロジェクト学習 2026</div>
+<div class="title-event">公立はこだて未来大学 プロジェクト学習 2026 
+<br/> 7. 「函館⼭ロープウェイ」を キャラクタロボットで盛り上げる</div>
 
-# Prismで始めるプロジェクト報告書
+# Prismで始めるプロジェクト報告書ワークショップ
 
 <div class="title-author">LaTeX 環境構築 & 構文ガイド</div>
 
