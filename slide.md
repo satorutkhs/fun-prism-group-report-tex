@@ -66,6 +66,41 @@ paginate: true
 <div class="sidebar">
   <div class="sidebar-title">Prism とは？</div>
   <div class="sidebar-items">
+    <div class="sidebar-item active">
+      <span class="sidebar-icon active">✓</span>
+      <span>概要</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>サインイン</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>テンプレート読込</span>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+
+### そもそも LaTeX（ラテフ）とは？
+
+- **論文やレポートを美しく作成するためのシステム**
+  - Wordのように見た目を直接編集するのではなく、文字とコマンド（命令）を書いて文章を構成します。
+  - 数式や図表、参考文献が多い文書を崩さずに作ることができます。
+- **未来大のプロジェクト報告書の指定形式**
+  - プロジェクト学習の成果報告書（数十ページ）は、大学の指定した LaTeX スタイルで執筆・提出する必要があります。
+  - Wordのレイアウト崩れに悩まされることなく、全員が統一された美しいフォーマットで出力できます。
+
+</div>
+
+---
+
+<!-- _class: content -->
+
+<div class="sidebar">
+  <div class="sidebar-title">Prism とは？</div>
+  <div class="sidebar-items">
     <div class="sidebar-item">
       <span class="sidebar-icon active">✓</span>
       <span>概要</span>
@@ -88,7 +123,7 @@ paginate: true
 <div class="step-with-image">
   <div class="step-text">
 
-1. ブラウザで **prism.openai.com** を開く
+1. ブラウザで [**prism.openai.com**](https://openai.com/ja-JP/prism/) を開く
 2. 画面左下の **「サインイン」** をクリック
 3. OpenAI アカウントでログイン
 
@@ -1166,96 +1201,96 @@ section.content .main-content ol {
 }
 
 /* ---------- Code Blocks ---------- */
-section.content .main-content pre {
-  background: #0B0F19;
-  border: 1px solid rgba(13, 27, 94, 0.1);
-  border-radius: 8px;
-  padding: 14px 18px;
-  margin: 10px 0;
-  overflow-x: auto;
-  box-shadow: 0 4px 12px rgba(13, 27, 94, 0.05);
+pre {
+  background: #0B0F19 !important;
+  border: 1px solid rgba(13, 27, 94, 0.1) !important;
+  border-radius: 8px !important;
+  padding: 14px 18px !important;
+  margin: 10px 0 !important;
+  overflow-x: auto !important;
+  box-shadow: 0 4px 12px rgba(13, 27, 94, 0.05) !important;
 }
 
-section.content .main-content pre code {
-  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Consolas', monospace;
-  font-size: 13.5px;
-  line-height: 1.6;
-  color: #e2e8f0;
-  background: none;
-  padding: 0;
+pre code {
+  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Consolas', monospace !important;
+  font-size: 13.5px !important;
+  line-height: 1.6 !important;
+  color: #e2e8f0 !important;
+  background: none !important;
+  padding: 0 !important;
 }
 
 /* Inline Code Style */
-section.content .main-content code {
-  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Consolas', monospace;
-  font-size: 14.5px;
-  background: #EEF0F8;
-  color: #3D40C4;
-  padding: 3px 6px;
-  border-radius: 4px;
-  font-weight: 500;
+code {
+  font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', 'Consolas', monospace !important;
+  font-size: 14.5px !important;
+  background: #EEF0F8 !important;
+  color: #3D40C4 !important;
+  padding: 3px 6px !important;
+  border-radius: 4px !important;
+  font-weight: 500 !important;
 }
 
 /* Syntax Highlighting for both Highlight.js and Prism.js */
-section.content .main-content pre code .hljs-comment,
-section.content .main-content pre code .hljs-quote,
-section.content .main-content pre code .token.comment,
-section.content .main-content pre code .token.prolog,
-section.content .main-content pre code .token.doctype,
-section.content .main-content pre code .token.cdata {
+pre code .hljs-comment,
+pre code .hljs-quote,
+pre code .token.comment,
+pre code .token.prolog,
+pre code .token.doctype,
+pre code .token.cdata {
   color: #6272a4 !important;
   font-style: italic !important;
 }
 
-section.content .main-content pre code .hljs-keyword,
-section.content .main-content pre code .hljs-selector-tag,
-section.content .main-content pre code .hljs-type,
-section.content .main-content pre code .token.keyword,
-section.content .main-content pre code .token.atrule,
-section.content .main-content pre code .token.attr-value {
+pre code .hljs-keyword,
+pre code .hljs-selector-tag,
+pre code .hljs-type,
+pre code .token.keyword,
+pre code .token.atrule,
+pre code .token.attr-value {
   color: #ff79c6 !important;
   font-weight: 600 !important;
 }
 
-section.content .main-content pre code .hljs-string,
-section.content .main-content pre code .hljs-meta .hljs-string,
-section.content .main-content pre code .token.string,
-section.content .main-content pre code .token.char,
-section.content .main-content pre code .token.attr-name {
+pre code .hljs-string,
+pre code .hljs-meta .hljs-string,
+pre code .token.string,
+pre code .token.char,
+pre code .token.attr-name {
   color: #50fa7b !important;
 }
 
-section.content .main-content pre code .hljs-variable,
-section.content .main-content pre code .hljs-template-variable,
-section.content .main-content pre code .token.variable,
-section.content .main-content pre code .token.property {
+pre code .hljs-variable,
+pre code .hljs-template-variable,
+pre code .token.variable,
+pre code .token.property {
   color: #8be9fd !important;
 }
 
-section.content .main-content pre code .hljs-function,
-section.content .main-content pre code .hljs-title,
-section.content .main-content pre code .token.function,
-section.content .main-content pre code .token.class-name {
+pre code .hljs-function,
+pre code .hljs-title,
+pre code .token.function,
+pre code .token.class-name {
   color: #50fa7b !important;
 }
 
-section.content .main-content pre code .hljs-number,
-section.content .main-content pre code .hljs-literal,
-section.content .main-content pre code .hljs-symbol,
-section.content .main-content pre code .token.number,
-section.content .main-content pre code .token.boolean,
-section.content .main-content pre code .token.constant {
+pre code .hljs-number,
+pre code .hljs-literal,
+pre code .hljs-symbol,
+pre code .token.number,
+pre code .token.boolean,
+pre code .token.constant {
   color: #bd93f9 !important;
 }
 
-section.content .main-content pre code .hljs-built_in,
-section.content .main-content pre code .token.builtin {
+pre code .hljs-built_in,
+pre code .token.builtin {
   color: #8be9fd !important;
 }
 
-section.content .main-content pre code .hljs-params,
-section.content .main-content pre code .token.operator,
-section.content .main-content pre code .token.punctuation {
+pre code .hljs-params,
+pre code .token.operator,
+pre code .token.punctuation {
   color: #f8f8f2 !important;
 }
 
