@@ -45,7 +45,7 @@ paginate: true
     <ul class="profile-list">
       <li>🏫 <strong>公立はこだて未来大学</strong></li>
       <li>🌐 <strong>Dotto</strong> Member</li>
-      <li>🚀 <strong>GDGoC Hakodate</strong> 主催・運営</li>
+      <li>🚀 <strong>GDGoC Japan Hackathon 2026</strong> 運営</li>
     </ul>
   </div>
 
@@ -53,7 +53,7 @@ paginate: true
     <h4 class="profile-section-title">好きな技術</h4>
     <ul class="profile-list">
       <li>📱 Flutter, Go</li>
-      <li>🤖 Copilot, Gemini CLI, Antigravity</li>
+      <li>🤖 Claude Code, Gemini CLI, Antigravity</li>
       <li>🔄 アジャイル開発, スクラム</li>
     </ul>
   </div>
