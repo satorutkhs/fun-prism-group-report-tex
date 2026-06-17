@@ -17,6 +17,59 @@ paginate: true
 
 ---
 
+<!-- _class: content -->
+
+<div class="sidebar">
+  <div class="sidebar-title">自己紹介</div>
+  <div class="sidebar-items">
+    <div class="sidebar-item active">
+      <span class="sidebar-icon active">👤</span>
+      <span>Profile</span>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+
+<div class="profile-header">
+  <div class="profile-title-group">
+    <h2 class="profile-name">Satoru Takahashi</h2>
+    <div class="profile-x">X: @cmd8051020498 / Satoru</div>
+  </div>
+  <div class="profile-avatar">ST</div>
+</div>
+
+<div class="profile-grid">
+  <div>
+    <h4 class="profile-section-title">所属・活動</h4>
+    <ul class="profile-list">
+      <li>🏫 <strong>公立はこだて未来大学</strong></li>
+      <li>🌐 <strong>Dotto</strong> Member</li>
+      <li>🚀 <strong>GDGoC Hakodate</strong> 主催・運営</li>
+    </ul>
+  </div>
+
+  <div>
+    <h4 class="profile-section-title">好きな技術</h4>
+    <ul class="profile-list">
+      <li>📱 Flutter, Go</li>
+      <li>🤖 Copilot, Gemini CLI, Antigravity</li>
+      <li>🔄 アジャイル開発, スクラム</li>
+    </ul>
+  </div>
+</div>
+
+<div class="profile-hobby">
+  <h4 class="profile-section-title">趣味</h4>
+  <p class="profile-hobby-text">
+    🏃‍♂️ <strong>マラソン</strong> ＆ ⛷️ <strong>スキー</strong> などを楽しんでいます！
+  </p>
+</div>
+
+</div>
+
+---
+
 <!-- _class: chapter -->
 
 <div class="chapter-number">01</div>
@@ -131,6 +184,13 @@ paginate: true
 <div class="info-box">
 
 アカウントがない場合は **無料** で作成できます。
+
+</div>
+
+<div class="warn-box">
+
+**アカウント選択の重要情報**：
+管理者（作った人）のアカウントが消失すると、プロジェクトフォルダも多分消えます。大学のGoogle Workspaceアカウントは卒業時に消去されるため、**個人のOpenAIアカウント**でプロジェクトを作るのがベストです。プロジェクト終了時にZIPでDLしておけば安心です。
 
 </div>
 
@@ -1407,6 +1467,85 @@ section.closing h1 {
 
 section.closing::after {
   display: none;
+}
+
+/* ---------- Self-Introduction Slide ---------- */
+.profile-header {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-bottom: 24px !important;
+  border-bottom: 1px solid #E0E3EF !important;
+  padding-bottom: 12px !important;
+}
+.profile-title-group {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+}
+.profile-name {
+  font-size: 36px !important;
+  margin: 0 !important;
+  color: #0D1B5E !important;
+  font-weight: 900 !important;
+}
+.profile-x {
+  font-size: 16px !important;
+  color: #3D40C4 !important;
+  font-weight: 700 !important;
+}
+.profile-avatar {
+  width: 64px !important;
+  height: 64px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(135deg, #3D40C4, #0D1B5E) !important;
+  color: white !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 24px !important;
+  font-weight: 900 !important;
+  box-shadow: 0 4px 12px rgba(61, 64, 196, 0.3) !important;
+  flex-shrink: 0 !important;
+}
+.profile-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 24px !important;
+  margin-bottom: 16px !important;
+}
+.profile-section-title {
+  font-size: 18px !important;
+  color: #0D1B5E !important;
+  border-bottom: 2px solid #3D40C4 !important;
+  padding-bottom: 4px !important;
+  margin-bottom: 12px !important;
+  font-weight: 700 !important;
+  margin-top: 0 !important;
+}
+.profile-list {
+  list-style-type: none !important;
+  padding-left: 0 !important;
+  margin: 0 !important;
+}
+.profile-list li {
+  margin-bottom: 8px !important;
+  font-size: 15px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  line-height: 1.5 !important;
+}
+.profile-list li::before {
+  content: none !important;
+}
+.profile-hobby {
+  margin-top: 16px !important;
+}
+.profile-hobby-text {
+  margin: 0 !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
 }
 
 /* ---------- Default pagination style ---------- */
