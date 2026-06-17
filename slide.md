@@ -8,7 +8,7 @@ paginate: true
 
 <div class="title-event">公立はこだて未来大学 プロジェクト学習 2026</div>
 
-# Prism で始める\nプロジェクト報告書
+# Prismで始めるプロジェクト報告書
 
 <div class="title-author">LaTeX 環境構築 & 構文ガイド</div>
 
