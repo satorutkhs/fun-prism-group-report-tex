@@ -625,6 +625,143 @@ Prism は `$latex` を無視し `$pdflatex` だけを見ます。
     </div>
     <div class="sidebar-item active">
       <span class="sidebar-icon active">✓</span>
+      <span>Prism の特徴</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>スタイルファイル</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>セクション構造</span>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+
+### Prism — 対話型編集 & 画像の LaTeX 化
+
+<div class="step-with-image">
+  <div class="step-text">
+
+- **対話型の指示と修正案のDiff表示**:
+  左下のチャットに「このセクションを日本語にして」「数式エラーを直して」と頼むと、AIが変更案を自動提示します。
+- **画像の LaTeX (TikZ) コード化**:
+  手描きの図案やダイアグラムをプロジェクトにアップロードし、「この図をLaTeXで生成して」と頼むとTikZコードに起こしてくれます。
+
+  </div>
+  <div class="step-image">
+    <img src="assets/prism_tik_picture.png" alt="TikZ自動生成" class="screenshot-sm">
+    <div class="screenshot-caption">▲ TikZによる図面自動生成の例</div>
+  </div>
+</div>
+
+</div>
+
+---
+
+<!-- _class: content -->
+
+<div class="sidebar">
+  <div class="sidebar-title">チーム共有 & 基本</div>
+  <div class="sidebar-items">
+    <div class="sidebar-item">
+      <span class="sidebar-icon active">✓</span>
+      <span>共有方法</span>
+    </div>
+    <div class="sidebar-item active">
+      <span class="sidebar-icon active">✓</span>
+      <span>Prism の特徴</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>スタイルファイル</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>セクション構造</span>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+
+### Prism — PDF 選択による該当コード同期
+
+コンパイル成功後、PDFプレビューの文字やエリアを選択すると、左ペインのLaTeXソースコードの該当位置がハイライトされ同期します。
+
+<div class="screenshot-container">
+  <img src="assets/prism_latex_pdf_sync.png" alt="PDFとコード同期" class="screenshot">
+  <div class="screenshot-caption">▲ PDFの選択位置とLaTeXコードが即座に同期</div>
+</div>
+
+</div>
+
+---
+
+<!-- _class: content -->
+
+<div class="sidebar">
+  <div class="sidebar-title">チーム共有 & 基本</div>
+  <div class="sidebar-items">
+    <div class="sidebar-item">
+      <span class="sidebar-icon active">✓</span>
+      <span>共有方法</span>
+    </div>
+    <div class="sidebar-item active">
+      <span class="sidebar-icon active">✓</span>
+      <span>Prism の特徴</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>スタイルファイル</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>セクション構造</span>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+
+### Prism — ツール機能とチーム共同作業
+
+<div class="step-with-image">
+  <div class="step-text">
+
+- **「ツール（Tools）」ボタンの機能**:
+  クリックすると画面右側に「プロジェクト情報」「コメント」「ログ」を表示するパネルが開きます。
+- **コメント機能による共同編集**:
+  文書内の特定の箇所にコメントを残すことができ、メンバー間で相談しながら共同で執筆を進められます。
+
+  </div>
+  <div class="step-image">
+    <img src="assets/prism_tools.png" alt="Prismツールパネル" class="screenshot-sm">
+    <div class="screenshot-caption">▲ 共同作業用コメントとビルドログの画面</div>
+  </div>
+</div>
+
+</div>
+
+---
+
+<!-- _class: content -->
+
+<div class="sidebar">
+  <div class="sidebar-title">チーム共有 & 基本</div>
+  <div class="sidebar-items">
+    <div class="sidebar-item">
+      <span class="sidebar-icon active">✓</span>
+      <span>共有方法</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon active">✓</span>
+      <span>Prism の特徴</span>
+    </div>
+    <div class="sidebar-item active">
+      <span class="sidebar-icon active">✓</span>
       <span>スタイルファイル</span>
     </div>
     <div class="sidebar-item">
