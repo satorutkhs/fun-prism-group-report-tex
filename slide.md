@@ -709,6 +709,53 @@ Prism は `$latex` を無視し `$pdflatex` だけを見ます。
       <span class="sidebar-icon active">✓</span>
       <span>共有方法</span>
     </div>
+    <div class="sidebar-item active">
+      <span class="sidebar-icon active">✓</span>
+      <span>Prism の特徴</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>スタイルファイル</span>
+    </div>
+    <div class="sidebar-item">
+      <span class="sidebar-icon">✓</span>
+      <span>セクション構造</span>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+
+### Prism — ツール機能とチーム共同作業
+
+<div class="step-with-image">
+  <div class="step-text">
+
+- **「ツール（Tools）」ボタンの機能**:
+  クリックすると画面右側に「プロジェクト情報」「コメント」「ログ」を表示するパネルが開きます。
+- **コメント機能による共同編集**:
+  文書内の特定の箇所にコメントを残すことができ、メンバー間で相談しながら共同で執筆を進められます。
+
+  </div>
+  <div class="step-image">
+    <img src="assets/prism_tools.png" alt="Prismツールパネル" class="screenshot-sm">
+    <div class="screenshot-caption">▲ 共同作業用コメントとビルドログの画面</div>
+  </div>
+</div>
+
+</div>
+
+---
+
+<!-- _class: content -->
+
+<div class="sidebar">
+  <div class="sidebar-title">チーム共有 & 基本</div>
+  <div class="sidebar-items">
+    <div class="sidebar-item">
+      <span class="sidebar-icon active">✓</span>
+      <span>共有方法</span>
+    </div>
     <div class="sidebar-item">
       <span class="sidebar-icon active">✓</span>
       <span>Prism の特徴</span>
